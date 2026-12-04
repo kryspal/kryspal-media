@@ -26,11 +26,11 @@
 <p align="center">状态：<strong>测试版</strong>。</p>
 
 <!-- latest:start -->
-> **最新版本：[0.9.18](https://github.com/kryspal/kryspal-media/releases/tag/v0.9.18)** · 2026-11-23
+> **最新版本：[0.9.19](https://github.com/kryspal/kryspal-media/releases/tag/v0.9.19)** · 2026-12-04
 >
-> - Tailscale 远程访问：免费的官方插件把服务器接入你的 tailnet，提供 https 地址，家人用 Tailscale 账号就能免密登录
-> - 支持反向代理：Kryspal App 经 Nginx 等反向代理也能登录，代理没把地址转过来时后台会提示
-> - 安全与稳定：Go 1.27.4 修复一个可以让服务器崩溃的 HTTP 漏洞，网盘播放断线续接时用缓存的直链，扫描结束后显示变化
+> - 18 种刮削语言：服务器的刮削语言可以选德语、法语、西班牙语、葡萄牙语、日语、韩语等，片名、简介和合集名都跟着它
+> - 播放更可靠：片源播到一半断了，会明确提示出错，不再被记成看完；网盘播放断线后恢复得更稳
+> - 抗量子签名：服务器身份、授权和官方插件目录改用 Ed25519 + ML-DSA-65 双重签名；退回 0.9.18 也不会丢失付费方案
 >
 > [全部版本](CHANGELOG.md)
 <!-- latest:end -->

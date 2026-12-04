@@ -2,6 +2,21 @@
 
 What changed for you in each release, newest first. The full notes, install and upgrade steps are on each release page.
 
+## [0.9.19](https://github.com/kryspal/kryspal-media/releases/tag/v0.9.19) · 2026-12-04
+
+- Scrape language: 18 languages for metadata (needs the TMDB plugin 2.7.0); collection names use the server's metadata language
+- Web player: when converting a file for the browser fails midway, playback stops with a clear message, the episode is not marked as watched and progress stays where it broke
+- Cloud drives: when the source ends a range early, the server closes the connection so players retry instead of treating a short reply as complete
+- Cloud drives: a slow direct link is waited for up to 25 seconds before falling back, and several viewers of the same file share one link request
+- Apple devices: HLS now declares the peak segment bitrate (with the average alongside), so high-bitrate Dolby Vision files are no longer refused midway
+- Runtime is taken from the video and audio tracks, so a long subtitle track no longer stretches it; re-read an item's media info to update one already in the library
+- Member avatars: members can crop their own avatar in the web player, administrators can adjust or clear the crop, and Emby and Jellyfin apps get the cropped picture
+- Subtitle search shows more details for each candidate and which one the plugin recommends
+- Audio track names no longer repeat the codec
+- The "Watching from outside" card lists this server's addresses
+- Security: server identity, licences and the official plugin catalog use dual Ed25519 + ML-DSA-65 signatures. The server fingerprint on the System page changes once after this update. Server plans in Kryspal Player need the matching app update
+- Downgrading to 0.9.18 after this update keeps your licence active
+
 ## [0.9.18](https://github.com/kryspal/kryspal-media/releases/tag/v0.9.18) · 2026-11-23
 
 - Network access plugin with Tailscale built in (free on every plan): an https address on ts.net, with the certificate requested automatically

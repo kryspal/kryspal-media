@@ -24,11 +24,11 @@
 <p align="center"><strong><a href="https://demo.kryspal.net/?lang=en">Live demo</a></strong>: browse a sample library and the admin console in your browser. Sample data only.</p>
 
 <!-- latest:start -->
-> **Latest release: [0.9.18](https://github.com/kryspal/kryspal-media/releases/tag/v0.9.18)** · 2026-11-23
+> **Latest release: [0.9.19](https://github.com/kryspal/kryspal-media/releases/tag/v0.9.19)** · 2026-12-04
 >
-> - Remote access with Tailscale: a free official plugin puts the server on your tailnet with an https address, and family members can sign in without a password using their Tailscale account
-> - Works behind reverse proxies: Kryspal apps sign in through Nginx and similar proxies, and the admin console tells you when the proxy hides the address
-> - Security and reliability: Go 1.27.4 fixes an HTTP flaw that could crash the server, cloud-drive playback reconnects with the cached direct link, and finished scans show what changed
+> - Metadata in 18 languages: pick German, French, Spanish, Portuguese, Japanese, Korean and more as the server's scrape language; titles, overviews and collection names follow it
+> - Playback you can trust: a stream that breaks midway is reported as an error instead of being marked as watched, and cloud-drive playback recovers more reliably
+> - Post-quantum signatures: server identity, licences and the official plugin catalog move to dual Ed25519 + ML-DSA-65 signatures; downgrading to 0.9.18 keeps your plan
 >
 > [All releases](CHANGELOG.md)
 <!-- latest:end -->
